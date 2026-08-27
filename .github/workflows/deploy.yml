@@ -32,4 +32,4 @@ jobs:
               --name hariom-web \
               -p 80:80 \
               --restart always \
-              h4tarakh/hariom-devops:latest
+              ${{ secrets.DOCKERHUB_USERNAME }}/hariom-devops:latest
