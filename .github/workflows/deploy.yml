@@ -22,7 +22,7 @@ jobs:
           key: ${{ secrets.VM_SSH_KEY }}
 
           script: |
-            sudo docker pull h4tarakh/hariom-devops:latest
+            sudo docker pull ${{ secrets.DOCKERHUB_USERNAME }}/hariom-devops:latest
 
             sudo docker stop hariom-web || true
 
